@@ -13,6 +13,18 @@ Project overview, methodology, and related investigations:
 - `poc/interpret_gpu_limit_report.rb`: Re-ranks and explains an existing JSON, summary CSV, or raw samples CSV report.
 - `test_gpu_limit_report.rb`: Tests metric parsing, per-window analysis, and safe recommendation behavior.
 
+## Install with Homebrew
+
+On an Apple silicon Mac, install the sweep tool and the report reader together.
+
+```sh
+brew install marianposaceanu/tap/apple-gpu-limit-poll
+gpu-limit-report --help
+interpret-gpu-limit-report --help
+```
+
+Use `gpu-limit-report` in place of `ruby gpu_limit_report_local.rb` and `interpret-gpu-limit-report` in place of `ruby poc/interpret_gpu_limit_report.rb`. Installation and help leave the system setting unchanged. A sweep requires administrator access and changes the GPU wired memory limit.
+
 ## Requirements
 
 - macOS with `sysctl`, `vm_stat`, and `memory_pressure`
